@@ -1,52 +1,64 @@
-# Urdu–English Cross-Encoder Models
+# Urdu–English Cross-Encoder NLP Project
 
-An NLP research and development project focused on building and evaluating **cross-encoder models for Urdu and English**. The goal is to improve semantic matching and relevance scoring between text pairs across the two languages.
+An academic Natural Language Processing (NLP) project to build **cross-encoder models for Urdu and English (UR–ENG)**. The models will process pairs of text together and predict how relevant or semantically related they are.
 
 ## Project Overview
 
-Unlike a bi-encoder, which encodes texts separately and compares their vector representations, a cross-encoder processes a text pair jointly. This allows the model to consider the relationship between both texts when predicting a relevance or similarity score.
+A cross-encoder takes two text inputs (for example, a search query and a document) and processes them jointly using a transformer model. It then produces a relevance or similarity score for that pair.
 
-This project will explore cross-encoder approaches for Urdu–English text, with a focus on semantic relevance and cross-lingual matching.
+Our project focuses on developing cross-encoder models that can work with Urdu and English text. These models can help identify relevant content by understanding the relationship between the query and the candidate text, rather than relying only on exact keyword overlap.
 
-## Objectives
+## Main Goals
 
-- Explore suitable pretrained multilingual models for Urdu and English.
-- Prepare and preprocess Urdu–English text-pair data.
-- Develop and fine-tune cross-encoder models for pairwise relevance scoring.
-- Investigate semantic labeling and relevance labels for training and evaluation.
-- Evaluate model performance on Urdu–English matching tasks.
-- Compare approaches and document experimental findings.
+- Build cross-encoder models for Urdu and English text.
+- Prepare and preprocess Urdu–English text-pair datasets.
+- Create or use semantic relevance labels for training.
+- Fine-tune suitable multilingual transformer models.
+- Generate relevance or similarity scores for text pairs.
+- Evaluate the models on Urdu–English matching tasks.
 
-## Planned Workflow
+## How a Cross-Encoder Works
 
-1. **Data collection and preparation** — identify suitable Urdu and English datasets and construct text pairs.
-2. **Preprocessing** — clean and normalize text while preserving language-specific characteristics.
-3. **Semantic labeling** — define relevance or similarity labels for text pairs.
-4. **Model selection** — examine multilingual pretrained transformer models suitable for cross-encoding.
-5. **Fine-tuning** — train models to score the relationship between paired texts.
-6. **Evaluation** — measure ranking and classification performance using appropriate metrics.
-7. **Analysis** — inspect errors and compare model behaviour across Urdu and English.
+1. **Input:** Provide a pair of texts, such as a query and a candidate document.
+2. **Joint encoding:** The model processes both texts together.
+3. **Scoring:** The model predicts a score representing the relevance or semantic relationship between them.
+4. **Ranking:** Candidate documents can be ranked using their predicted scores.
 
-## Intended Applications
+## Example Use Case
 
-- Urdu–English semantic similarity
-- Cross-lingual text matching
-- Query–document relevance scoring
-- Bilingual information retrieval and reranking
+**Query:** What is artificial intelligence?
 
-## Project Status
+**Candidate documents:**
+- Document A: An explanation of artificial intelligence and its applications.
+- Document B: A passage about the history of agriculture.
 
-**Planning and development.** The repository will be updated as datasets, experiments, model implementations, and evaluation results are completed. Planned components are not presented as completed results.
+The cross-encoder assigns a relevance score to each query–document pair so that the more relevant content can be ranked higher.
+
+The same type of matching will be explored with Urdu text and Urdu–English language combinations.
+
+## Planned Development Steps
+
+1. Dataset selection and preparation
+2. Urdu and English text preprocessing
+3. Semantic relevance labeling
+4. Selection of multilingual transformer models
+5. Cross-encoder implementation and fine-tuning
+6. Model evaluation and comparison
+7. Integration and documentation
+
+## Project Scope
+
+The focus is on implementing and developing Urdu–English cross-encoder models for semantic matching and relevance scoring. The repository will contain the code, datasets or dataset references, model configurations, and documentation as development progresses.
 
 ## Team
 
 - Muhammad Aryan
 - Semal Fatima
 
-## Academic Supervision
+## Instructor
 
-**Instructor:** Yasin Nasir
+Yasin Nasir
 
 ---
 
-*This project is developed as part of an academic NLP project.*
+*Academic NLP project — Urdu–English Cross-Encoder Model Development.*
